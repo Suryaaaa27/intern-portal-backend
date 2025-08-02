@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Intern Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Splash Screen -->
+<div id="splash">
+  <h1>🌟 Welcome Intern 🌟</h1>
+</div>
+  <div class="container">
+    <h1>👨‍💻 Intern Dashboard</h1>
+
+    <div class="card">
+  <img src="https://icon2.cleanpng.com/ci3/irf/jze/abooc86ms.webp" alt="Intern Avatar" class="avatar">
+  <p><strong>👤 Name:</strong> <span id="internName">Loading...</span></p>
+  <p><strong>🔗 Referral Code:</strong> <span id="referralCode">Loading...</span></p>
+  <p><strong>💰 Total Donations:</strong> ₹<span id="donations">0</span></p>
+</div>
+
+
+    <div class="rewards">
+      <h2>🏆 Rewards & Unlockables</h2>
+      <ul id="rewardList"></ul>
+    </div>
+
+    <a href="leaderboard.html" class="button">🏆 View Leaderboard</a>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+  window.addEventListener('DOMContentLoaded', () => {
+    const splash = document.getElementById('splash');
+    setTimeout(() => {
+      splash.classList.add('hide');
+    }, 1200); // Splash stays for 1.2s
+  });
+</script>
+
+</body>
+
+</html>
